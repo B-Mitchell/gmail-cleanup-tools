@@ -1,0 +1,12 @@
+# Gmail Cleanup Tools - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Progress bars for better user experience during email scanning/deletion
+tqdm==4.67.1
+
+# Note: The following packages are part of Python's standard library
+# and do not need to be installed separately:
+# - imaplib (IMAP email protocol support)
+# - email (email message parsing)
+# - getpass (secure password input)
+# - ssl (secure socket connections)
